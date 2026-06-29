@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ title }} {% endblock %}
+
+{% block content %}
+<h1 style="text-align: center;">О НАС</h1>
+
+<div class="card mb-3" style="max-width: 1200px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/images/otus_logo.svg" alt="лого otus" class="img-fluid rounded-start" style="width:300px; padding: 30px 10px;">
+
+    </div>
+    <div class="col-md-8">
+      <div class="card-body" style="background-color: #b4b538; color: white">
+        <h5 class="card-title">Сайт</h5>
+        <p class="card-text">Сайт создан в рамках выполнения домашнего задания FAST API при прохождении курса Python Developer: Base Python на образовательной платформе OTUS.</p>
+        <p>Цель продемонстрировать базовые навыки: создания приложения FastAPI, создание представлений, применение стилей Bootstrap, добавление роутеров и многое другое.</p>
+
+        <p class="card-text"><small class="text-muted">Больше информации на сайте <a href="https://otus.ru/">OTUS</a>. </small></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style=" display: flex; justify-content: end">
+<div class="card mb-3" style="max-width: 1200px;">
+  <div class="row g-0">
+
+    <div class="col-md-8">
+      <div class="card-body" style="background-color: #e36888; color: white">
+        <h5 class="card-title">Разработчик</h5>
+        <p class="card-text">Меня зовут Воронина Елена. Несколько фактов обо мне:
+          <ul>
+          <li>
+             есть собака Пеннивайз
+          </li>
+           <li>
+             считаю лягушек милыми
+          </li>
+           <li>
+             не одобряю переработки сверхурочно
+          </li>
+           <li>
+             учусь на курсе Питон разработчик от OTUS
+          </li>
+          </ul>
+        </p>
+        <p class="card-text"><small style="color: #f2d88f">По вопросам обращаться в телеграм @rabe_lu</a>. </small></p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <img src="/images/frog.png" alt="картинка лягушечки" class="img-fluid rounded-start" style="width: 350px">
+
+    </div>
+  </div>
+</div>
+</div>
+
+{% endblock %}
